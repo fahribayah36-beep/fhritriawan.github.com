@@ -1,0 +1,109 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>XEAT.CO – Sewa Alat Camping Tangerang</title>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eceee6;--sf:#fff;--tx:#1d2a22;--mu:#5b6a60;--pine:#1f3a2e;--gold:#e0a526;--bd:#d3d8cc;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121a15;--sf:#1b261f;--tx:#e6ebe3;--mu:#9aa89e;--pine:#2c5442;--bd:#2c3a31;color-scheme:dark}}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}*{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:"Big Shoulders Display",Impact,sans-serif;line-height:1;margin:0}
+a{color:inherit}button{font:inherit;cursor:pointer}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:var(--pine);color:#fff;display:flex;align-items:center;gap:12px;padding:12px 5vw}
+.logo{font:900 28px "Big Shoulders Display",sans-serif;color:var(--gold);text-decoration:none;margin-right:auto}
+nav a{color:#fff;text-decoration:none;margin-left:16px;font-weight:600}
+@media(max-width:640px){nav{display:none}}
+.cartb{background:var(--gold);color:#1d2a22;border:0;border-radius:99px;padding:8px 16px;font-weight:700}
+.hero{background:linear-gradient(180deg,var(--pine),#0f2219);color:#fff;padding:56px 5vw 72px}
+.hero h1{font-size:clamp(52px,11vw,128px);font-weight:900;letter-spacing:-1px;max-width:11ch}
+.hero p{max-width:48ch;color:#cfdcd2;font-size:18px}
+.btn{display:inline-block;border:0;border-radius:10px;padding:13px 22px;font-weight:700;text-decoration:none;background:var(--gold);color:#1d2a22}
+.btn.g{background:transparent;color:#fff;border:2px solid #fff6}
+main{padding:0 5vw;max-width:1200px;margin:auto}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:-28px 0 24px;background:var(--sf);padding:14px;border-radius:14px;border:1px solid var(--bd)}
+.bar input{flex:1 1 220px;padding:11px 14px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font:inherit}
+.chip{border:1px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:99px;padding:8px 14px}.chip.on{background:var(--pine);color:#fff;border-color:var(--pine)}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:12px;display:flex;flex-direction:column}
+.im{aspect-ratio:4/3;border-radius:10px;background:#dfe3d8;display:grid;place-items:center;font-size:48px;overflow:hidden}.im img{width:100%;height:100%;object-fit:cover}
+.card small{color:var(--mu)}.card h3{font-size:22px;margin:6px 0}.pr{font-weight:700;margin:auto 0 10px}
+.card button{border:0;border-radius:10px;padding:10px;background:var(--pine);color:#fff;font-weight:700}.card button:disabled{opacity:.5;cursor:default}
+section{padding:56px 0}section h2{font-size:48px;margin-bottom:20px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:18px}.steps li::before{content:counter(s);font:900 40px "Big Shoulders Display";color:var(--gold);display:block}
+footer{background:var(--pine);color:#fff;padding:40px 5vw}footer p{margin:6px 0}
+.dr{position:fixed;inset:0;background:#0008;z-index:20;display:none}.dr.on{display:block}
+.pan{position:absolute;right:0;top:0;bottom:0;width:min(420px,100%);background:var(--sf);padding:18px;overflow:auto}
+.row{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--bd)}.row span{flex:1}
+.q{width:30px;height:30px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--tx)}
+label{display:block;font-weight:600;margin-top:10px;font-size:14px}.f{width:100%;padding:10px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font:inherit}
+.wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;border-radius:99px;padding:14px 18px;font-weight:700;text-decoration:none;z-index:6}
+#admin{display:none}.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:640px}td,th{padding:6px;border-bottom:1px solid var(--bd);text-align:left}td input{width:100%;padding:6px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx)}
+.del{background:#b33a2e;color:#fff;border:0;border-radius:8px;padding:6px 10px}
+</style></head><body>
+<header><a class="logo" href="#">XEAT.CO</a><nav><a href="#katalog">Katalog</a><a href="#cara">Cara sewa</a><a href="#kontak">Kontak</a><a href="#admin">Admin</a></nav><button class="cartb" onclick="openCart()">Keranjang (<b id="cc">0</b>)</button></header>
+<div id="site">
+<div class="hero"><h1>Weekend nggak harus ke cafe terus</h1><p>Sewa tenda, carrier, kompor sampai jaket gunung di Tangerang. Harga per hari, tinggal pilih dan pesan lewat WhatsApp.</p><a class="btn" href="#katalog">Lihat katalog</a> <a class="btn g" href="#cara">Cara sewa</a></div>
+<main><div class="bar" id="katalog"><input id="q" placeholder="Cari barang, misal: tenda" oninput="render()"><div id="cats"></div></div>
+<div id="grid"></div>
+<section id="cara"><h2>Cara sewa</h2><ol class="steps"><li>Pilih barang dan tambahkan ke keranjang.</li><li>Isi tanggal ambil, tanggal kembali dan nama kamu.</li><li>Tekan “Pesan via WhatsApp”, pesanan langsung terkirim ke admin.</li><li>Ambil barang di toko dengan KTP sebagai jaminan.</li></ol></section></main>
+<footer id="kontak"><h2 style="font-size:40px;color:var(--gold)">XEAT.CO</h2><p>📍 Jl. Binong Permai, Blok D8 No 18, Tangerang</p><p>💬 <a href="https://wa.me/6285771489924" target="_blank">+62 857-7148-9924</a></p><p>📷 <a href="https://instagram.com/xeat.co" target="_blank">@xeat.co</a> · TikTok @xeat.co_</p></footer>
+</div>
+<main id="admin"><section><h2>Panel admin</h2><div id="ad"></div></section></main>
+<a class="wa" href="https://wa.me/6285771489924" target="_blank">WhatsApp</a>
+<div class="dr" id="dr" onclick="if(event.target===this)closeCart()"><div class="pan"><div style="display:flex"><h2 style="font-size:36px;flex:1">Keranjang</h2><button class="q" onclick="closeCart()">✕</button></div><div id="items"></div>
+<label>Tanggal ambil</label><input type="date" class="f" id="d1" onchange="tot()"><label>Tanggal kembali</label><input type="date" class="f" id="d2" onchange="tot()"><label>Nama</label><input class="f" id="nm"><label>Catatan</label><input class="f" id="nt" placeholder="Opsional">
+<p id="sum"></p><p id="err" style="color:#c0392b"></p><button class="btn" style="width:100%" onclick="checkout()">Pesan via WhatsApp</button></div></div>
+<script>
+const WA='6285771489924',DEF=[
+{"id":"p0","n":"Sepatu Gunung UK 36-44","c":"Pakaian","p":25000,"i":"img/p0.jpg"},
+{"id":"p1","n":"Kursi Lipat Trail Top","c":"Furnitur","p":10000,"i":"img/p1.jpg"},
+{"id":"p2","n":"Meja Lipat Cordura","c":"Furnitur","p":10000,"i":"img/p2.jpg"},
+{"id":"p3","n":"Nesting 1 Set Speeds","c":"Masak","p":20000,"i":"img/p3.jpg"},
+{"id":"p4","n":"Tripod 170cm Mixio","c":"Aksesoris","p":15000,"i":"img/p4.jpg"},
+{"id":"p5","n":"Kompor Portable Omicko","c":"Masak","p":15000,"i":"img/p5.jpg"},
+{"id":"p6","n":"Tenda Arei Elioth 4-5 Orang","c":"Tenda","p":35000,"i":"img/p6.jpg"},
+{"id":"p7","n":"Tenda Arei M29 4-5 Orang","c":"Tenda","p":45000,"i":"img/p7.jpg"},
+{"id":"p8","n":"Kompor Kotak Speeds","c":"Masak","p":15000,"i":"img/p8.jpg"},
+{"id":"p9","n":"Kompor Bulat Speeds","c":"Masak","p":15000,"i":"img/p9.jpg"},
+{"id":"p10","n":"Trekking Pole Trail Top / Naturehike","c":"Aksesoris","p":15000,"i":"img/p10.jpg"},
+{"id":"p11","n":"Tas Carrier 45L & 60L Consina/Hikemore","c":"Tas","p":20000,"i":"img/p11.jpg"},
+{"id":"p12","n":"Kasur Angin + Pompa","c":"Tidur","p":15000,"i":"img/p12.jpg"},
+{"id":"p13","n":"Hydropack Credifox","c":"Tas","p":20000,"i":"img/p13.jpg"},
+{"id":"p14","n":"Sleeping Bag Tendaki/Leuser","c":"Tidur","p":20000,"i":"img/p14.jpg"},
+{"id":"p15","n":"Matras Gunung","c":"Tidur","p":15000,"i":"img/p15.jpg"},
+{"id":"p16","n":"Lampu Tenda Antarestar","c":"Aksesoris","p":7000,"i":"img/p16.jpg"},
+{"id":"p17","n":"Grill Pan Sukiyaki Bulgogi","c":"Masak","p":15000,"i":"img/p17.jpg"},
+{"id":"p18","n":"Flysheet Credifox 2x3 / 3x4","c":"Tenda","p":20000,"i":"img/p18.jpg"},
+{"id":"p19","n":"Jaket Puffer Credifox M-XL","c":"Pakaian","p":20000,"i":"img/p19.jpg"},
+{"id":"p20","n":"Jaket Gorpcore Credifox M-XL","c":"Pakaian","p":20000,"i":"img/p20.jpg"},
+{"id":"p21","n":"Kacamata Steampunk","c":"Aksesoris","p":5000,"i":"img/p21.jpg"},
+{"id":"p22","n":"Headlamp Antarestar/Decathlon","c":"Aksesoris","p":10000,"i":"img/p22.jpg"},
+{"id":"p23","n":"Tiang Flysheet Big Adventure","c":"Tenda","p":10000,"i":"img/p23.jpg"},
+{"id":"p24","n":"Tas Carrier Premium Arei Cartenz 60L","c":"Tas","p":35000,"i":"img/p24.jpg"},
+{"id":"p25","n":"Daypack Credifox Hitam/Silver","c":"Tas","p":0,"i":"img/p25.jpg"},
+{"id":"p26","n":"Tenda Dhaulagiri 1-2 Orang","c":"Tenda","p":0,"i":"img/p26.jpg"}];
+const $=s=>document.querySelector(s);
+const ld=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let P=ld('xp')||DEF,O=ld('xo')||[],C={},cat='Semua',auth=false;
+const rp=n=>n>0?'Rp'+Number(n).toLocaleString('id-ID'):'Tanya harga';
+function cats(){const cs=['Semua',...new Set(P.map(p=>p.c))];$('#cats').innerHTML=cs.map(c=>`<button class="chip${c===cat?' on':''}" onclick="cat='${c}';cats();render()">${c}</button>`).join(' ')}
+function render(){const q=$('#q').value.toLowerCase();$('#grid').innerHTML=P.filter(p=>(cat==='Semua'||p.c===cat)&&p.n.toLowerCase().includes(q)).map(p=>`<div class="card"><div class="im">${p.i?`<img src="${p.i}" alt="${p.n}">`:'⛺'}</div><small>${p.c}</small><h3>${p.n}</h3><div class="pr">${rp(p.p)}${p.p>0?' <small>/hari</small>':''}</div><button ${p.off?'disabled':''} onclick="add('${p.id}')">${p.off?'Sedang disewa':C[p.id]?'Tambah lagi ('+C[p.id]+')':'Tambah ke keranjang'}</button></div>`).join('')||'<p>Barang tidak ditemukan. Coba kata lain.</p>'}
+function add(id){C[id]=(C[id]||0)+1;upd()}
+function qty(id,d){C[id]+=d;if(C[id]<1)delete C[id];upd()}
+function upd(){$('#cc').textContent=Object.values(C).reduce((a,b)=>a+b,0);render();$('#items').innerHTML=Object.keys(C).map(id=>{const p=P.find(x=>x.id===id);return p?`<div class="row"><span>${p.n}<br><small>${rp(p.p)}</small></span><button class="q" onclick="qty('${id}',-1)">−</button><b>${C[id]}</b><button class="q" onclick="qty('${id}',1)">+</button></div>`:''}).join('')||'<p>Keranjang masih kosong. Pilih barang di katalog.</p>';tot()}
+function days(){const a=new Date($('#d1').value),b=new Date($('#d2').value);return Math.max(1,Math.round((b-a)/864e5)||1)}
+function tot(){const d=days(),s=Object.keys(C).reduce((t,id)=>{const p=P.find(x=>x.id===id);return t+(p?p.p*C[id]:0)},0);$('#sum').innerHTML=`Lama sewa: <b>${d} hari</b><br>Total: <b>${rp(s*d)}</b>`;return s*d}
+function openCart(){$('#dr').classList.add('on');upd()}function closeCart(){$('#dr').classList.remove('on')}
+function checkout(){const ks=Object.keys(C);if(!ks.length)return $('#err').textContent='Tambahkan minimal satu barang.';if(!$('#nm').value.trim())return $('#err').textContent='Isi nama kamu dulu.';$('#err').textContent='';const d=days(),t=tot();
+const m=`Halo XEAT.CO, saya mau sewa:\n${ks.map(id=>{const p=P.find(x=>x.id===id);return`- ${p.n} x${C[id]} (${rp(p.p)}/hari)`}).join('\n')}\nTanggal: ${$('#d1').value} s/d ${$('#d2').value} (${d} hari)\nTotal: ${rp(t)}\nNama: ${$('#nm').value}\nCatatan: ${$('#nt').value||'-'}`;
+O.unshift({w:new Date().toLocaleString('id-ID'),nm:$('#nm').value,m,t});sv('xo',O);window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(m),'_blank')}
+function admin(){const el=$('#ad');if(!auth){el.innerHTML=`<p>Masukkan PIN admin (awal: 1234).</p><input class="f" id="pin" type="password" style="max-width:220px"> <button class="btn" onclick="if($('#pin').value===(ld('xpin')||'1234')){auth=true;admin()}else $('#pe').textContent='PIN salah.'">Masuk</button><p id="pe" style="color:#c0392b"></p>`;return}
+const cs=[...new Set(P.map(p=>p.c))];el.innerHTML=`<div class="tbl"><table><tr><th>Nama</th><th>Kategori</th><th>Harga/hari</th><th>Tersedia</th><th></th></tr>${P.map((p,i)=>`<tr><td><input value="${p.n}" onchange="P[${i}].n=this.value"></td><td><input value="${p.c}" onchange="P[${i}].c=this.value"></td><td><input type="number" value="${p.p}" onchange="P[${i}].p=+this.value"></td><td><input type="checkbox" ${p.off?'':'checked'} onchange="P[${i}].off=!this.checked"></td><td><button class="del" onclick="if(this.dataset.k){P.splice(${i},1);admin()}else{this.dataset.k=1;this.textContent='Yakin?'}">Hapus</button></td></tr>`).join('')}</table></div>
+<p><button class="btn" onclick="P.push({id:'n'+Date.now(),n:'Barang baru',c:'${cs[0]}',p:10000});admin()">Tambah barang</button> <button class="btn" onclick="sv('xp',P);cats();render();this.textContent='Tersimpan ✓'">Simpan perubahan</button> <button class="btn g" style="color:var(--tx)" onclick="localStorage.removeItem('xp');P=JSON.parse(JSON.stringify(DEF));admin()">Kembalikan data awal</button></p>
+<label>Ganti PIN</label><input class="f" style="max-width:220px" id="np"> <button class="btn" onclick="sv('xpin',$('#np').value||'1234');this.textContent='PIN diganti ✓'">Ganti PIN</button>
+<h2 style="font-size:36px;margin-top:32px">Riwayat pesanan (${O.length})</h2>${O.map(o=>`<div class="card" style="margin:10px 0"><small>${o.w}</small><b>${o.nm} – ${rp(o.t)}</b><pre style="white-space:pre-wrap;font:inherit">${o.m}</pre></div>`).join('')||'<p>Belum ada pesanan.</p>'}`}
+function route(){const a=location.hash==='#admin';$('#site').style.display=a?'none':'';$('#admin').style.display=a?'block':'none';if(a)admin()}
+const td=new Date(),tm=new Date(Date.now()+864e5);$('#d1').value=td.toISOString().slice(0,10);$('#d2').value=tm.toISOString().slice(0,10);
+addEventListener('hashchange',route);cats();upd();route();
+</script></body></html>
